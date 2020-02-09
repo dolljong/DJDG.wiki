@@ -7,4 +7,4 @@ Welcome to the DJDG wiki!
 현재 2020년 버전을 준비중입니다. 
 그동안 추가 개발된 기능들을 정리하여 공개할 예정입니다.
 
-#Under Construction
+!! Under Construction !!
